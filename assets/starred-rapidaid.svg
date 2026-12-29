@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="210" gradientUnits="userSpaceOnUse"><stop stop-color="#081B2A"/><stop offset=".58" stop-color="#10263D"/><stop offset="1" stop-color="#211B43"/></linearGradient>
+    <linearGradient id="edge" x1="20" y1="0" x2="880" y2="210" gradientUnits="userSpaceOnUse"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#818CF8"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#67E8F9" stop-opacity="0"/><stop offset=".5" stop-color="#67E8F9" stop-opacity=".35"/><stop offset="1" stop-color="#67E8F9" stop-opacity="0"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#BAE6FD" stroke-opacity=".045"/></pattern>
+  </defs>
+  <rect x="2" y="2" width="896" height="206" rx="22" fill="url(#bg)" stroke="url(#edge)" stroke-opacity=".7" stroke-width="2"/>
+  <rect x="3" y="3" width="894" height="204" rx="21" fill="url(#grid)"/>
+  <rect x="3" y="3" width="894" height="204" rx="21" fill="url(#shine)" opacity=".55"><animate attributeName="x" values="-900;900" dur="8s" repeatCount="indefinite"/></rect>
+  <circle cx="835" cy="48" r="20" fill="#22D3EE" fill-opacity=".09"/>
+  <path d="m835 33 4.7 9.5 10.5 1.5-7.6 7.4 1.8 10.5-9.4-5-9.4 5 1.8-10.5-7.6-7.4 10.5-1.5L835 33Z" fill="#67E8F9"/>
+  <text x="54" y="58" fill="#67E8F9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2">FEATURED · REAL-TIME SYSTEMS</text>
+  <text x="54" y="108" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="34" font-weight="750">RapidAid</text>
+  <text x="54" y="142" fill="#CBD5E1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17">Emergency dispatch with live updates and AI-assisted voice triage</text>
+  <text x="54" y="177" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing=".6">NODE.JS  ·  SSE  ·  GEOLOCATION  ·  AI</text>
+</svg>
