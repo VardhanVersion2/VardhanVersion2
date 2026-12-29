@@ -1,170 +1,181 @@
 <div align="center">
 
-# Vardhan Kushwaha
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-hero.svg">
+  <img src="./assets/profile-hero.svg" alt="Vardhan Kushwaha — Backend, distributed systems, and applied AI engineer" width="100%">
+</picture>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-vk--29.vercel.app-111827?style=for-the-badge&logo=vercel)](https://vk-29.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/vardhan-kushwaha-8ab04b304)
-[![Codeforces](https://img.shields.io/badge/Codeforces-VardanK-1F8ACB?style=for-the-badge&logo=codeforces)](https://codeforces.com/profile/VardhanK)
-[![YouTube](https://img.shields.io/badge/YouTube-Vardhan--Kushwaha-FF0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/@Vardhan_KushwahaKK)
+[![Codeforces](https://img.shields.io/badge/Codeforces-VardhanK-1F8ACB?style=for-the-badge&logo=codeforces)](https://codeforces.com/profile/VardhanK)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vardhankushwaha555@gmail.com)
 
-**Backend & Distributed Systems | Applied AI/ML | Java · Spring Boot · Python · React**
-
-*B.Tech Computer Science student focused on building reliable APIs, practical ML systems, and real-world full-stack products.*
+**Backend & Distributed Systems · Applied AI/ML · Java · Spring Boot · Python · React**
 
 </div>
 
 ---
 
-## Open to opportunities
+## Engineering profile
 
-I am actively interested in **remote internships and entry-level opportunities** in:
+B.Tech Computer Science student focused on building reliable APIs, practical machine-learning systems, and real-world full-stack products. I enjoy working across system design, implementation, testing, deployment, and measurable evaluation.
 
-- Backend engineering
-- Java / Spring Boot development
-- Applied AI and machine learning
-- Full-stack software engineering
-- Distributed systems and cloud platform fundamentals
-
-My best work demonstrates the complete engineering loop: problem framing, system design, implementation, testing, deployment, documentation, and measured evaluation.
+> **Open to remote internships and entry-level roles** in backend engineering, Java/Spring Boot, applied AI/ML, and full-stack software engineering.
 
 ---
 
-## Core strengths
+## Technology stack
 
-| Area | Working knowledge |
+| Area | Technologies |
 |:--|:--|
-| **Backend engineering** | REST APIs, layered architecture, validation, persistence, authentication, service integration |
-| **Languages** | Java, Python, JavaScript, TypeScript, C, C++ |
-| **Frameworks** | Spring Boot, Spring Data JPA, Node.js, Express, FastAPI, Flask |
-| **Frontend** | React, Next.js, Vite, HTML, CSS, Tailwind CSS |
-| **AI / ML** | Feature engineering, scikit-learn, classification, model comparison, evaluation, RAG fundamentals |
-| **Data** | NumPy, Pandas, PostgreSQL, MySQL, MongoDB, Jupyter, Matplotlib, Seaborn |
-| **Systems & tools** | Git, GitHub, Docker, Linux, Maven, Vercel, Railway, n8n |
+| **Languages** | `Java` `Python` `JavaScript` `TypeScript` `C` `C++` |
+| **Backend** | `Spring Boot` `Spring Data JPA` `Node.js` `Express` `FastAPI` `Flask` |
+| **Frontend** | `React` `Next.js` `Vite` `HTML5` `CSS3` `Tailwind CSS` |
+| **AI / ML** | `scikit-learn` `Pandas` `NumPy` `Jupyter` `RAG` `LLM Integration` |
+| **Data** | `PostgreSQL` `MySQL` `MongoDB` |
+| **Systems** | `REST APIs` `Git` `GitHub` `Docker` `Linux` `Maven` `Vercel` |
 
 ---
 
 ## Featured engineering work
 
-### 1. [RapidAid — Emergency Medical Assistance](https://github.com/VardhanVersion2/RapidAid)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A real-time emergency assistance platform built around concurrent dispatch workflows and low-bandwidth use.
+### [RapidAid](https://github.com/VardhanVersion2/RapidAid)
 
-- JavaScript frontend with a zero-dependency Node.js backend
-- Server-Sent Events for synchronized incident updates
-- Haversine-based responder distance calculation
-- Concurrent first-responder claim protection
-- OpenAI transcription and Gemini structured medical summaries
-- Native Android WebView deployment
+Real-time emergency medical assistance platform.
+
+- JavaScript + zero-dependency Node.js
+- SSE dispatch synchronization
+- Haversine responder matching
+- Concurrent claim protection
+- OpenAI voice transcription
+- Gemini structured triage
 
 [Repository](https://github.com/VardhanVersion2/RapidAid) · [Live demo](https://rapid-aid-xqvr.onrender.com/)
 
-### 2. [SocialSentinel AI — Bot Detection](https://github.com/VardhanVersion2/Sentinal-AI-Applied-ML-Bot-Detection-Classification-Benchmark)
+</td>
+<td width="50%" valign="top">
 
-An applied binary classification system for estimating whether public account metadata resembles a human or automated account.
+### [SocialSentinel AI](https://github.com/VardhanVersion2/Sentinal-AI-Applied-ML-Bot-Detection-Classification-Benchmark)
 
-- Data cleaning and account-level feature engineering
-- Logistic Regression, Random Forest, and XGBoost benchmarking
-- Stratified cross-validation and held-out test evaluation
+Applied account-classification and model benchmarking system.
+
+- Data cleaning and feature engineering
+- Logistic Regression, Random Forest, XGBoost
+- Stratified cross-validation
+- Precision, recall, F1, ROC-AUC
 - Flask API and dashboard
-- Precision, recall, F1, ROC-AUC, PR-AUC, and inference latency reporting
 
 [Repository](https://github.com/VardhanVersion2/Sentinal-AI-Applied-ML-Bot-Detection-Classification-Benchmark) · [Live demo](https://sentinal-ai-applied-ml-bot-detection.onrender.com/)
 
-### 3. [KarmaTute — AI Competency Intelligence](https://github.com/VardhanVersion2/KarmaTute-AI-Competency-Based-Platform-for-Officials-PS26101)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-Team-lead delivery for Smart India Hackathon PS26101, connecting competency gaps with assessments and personalized learning actions.
+### [KarmaTute](https://github.com/VardhanVersion2/KarmaTute-AI-Competency-Based-Platform-for-Officials-PS26101)
 
+SIH 26101 competency intelligence platform.
+
+- Team leadership and system architecture
 - React and Vite frontend
 - Java 17 and Spring Boot REST backend
 - Docker Compose deployment
-- Structured AI guidance and learning workflows
-- System architecture and team technical direction
+- Structured AI learning workflows
 
 [Repository](https://github.com/VardhanVersion2/KarmaTute-AI-Competency-Based-Platform-for-Officials-PS26101) · [Live demo](https://karma-tute-ai-competency-based-plat.vercel.app)
 
-### 4. [Authora — Library Management API](https://github.com/VardhanVersion2/Authora-Library-management-system)
+</td>
+<td width="50%" valign="top">
 
-A Java backend for book inventory and library member management.
+### [Authora](https://github.com/VardhanVersion2/Authora-Library-management-system)
+
+Library inventory and member management backend.
 
 - Spring Boot REST services
-- Controller–Service–Repository separation
-- Spring Data JPA persistence
-- PostgreSQL/MySQL configuration with H2 for local testing
-- Maven build and unit test setup
+- Controller-Service-Repository layering
+- Spring Data JPA
+- PostgreSQL/MySQL and H2
+- Maven build setup
 
 [Repository](https://github.com/VardhanVersion2/Authora-Library-management-system)
 
-### 5. [RAG Systems](https://github.com/VardhanVersion2/RAG-Systems)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-A learning and experimentation repository for retrieval-augmented generation, covering indexing, retrieval, answer synthesis, evaluation, and agentic RAG patterns.
+### [RAG Systems](https://github.com/VardhanVersion2/RAG-Systems)
+
+Retrieval-augmented generation experiments and evaluation notes.
+
+- Chunking and embedding experiments
+- Vector and hybrid retrieval
+- Answer synthesis
+- Retrieval quality measurement
+- Traditional and agentic RAG
 
 [Repository](https://github.com/VardhanVersion2/RAG-Systems)
 
-### 6. [VK-29 — Engineering Portfolio](https://github.com/VardhanVersion2/VK-29)
+</td>
+<td width="50%" valign="top">
 
-A Next.js portfolio with a server-side AI assistant and project-focused engineering presentation.
+### [VK-29](https://github.com/VardhanVersion2/VK-29)
+
+Next.js engineering portfolio with an AI assistant.
+
+- Next.js and TypeScript
+- Server-side Gemini integration
+- Safe local fallback
+- Responsive project presentation
+- Vercel deployment
 
 [Repository](https://github.com/VardhanVersion2/VK-29) · [Live portfolio](https://vk-29.vercel.app)
 
+</td>
+</tr>
+</table>
+
 ---
 
-## Engineering approach
+## Engineering loop
 
 ```text
-Understand the requirement
-        |
-        v
-Design the system and interfaces
-        |
-        v
-Implement a minimal complete version
-        |
-        v
-Test behavior and failure cases
-        |
-        v
-Measure performance and limitations
-        |
-        v
-Document, deploy, and improve
+UNDERSTAND  →  DESIGN  →  BUILD  →  TEST  →  MEASURE  →  DEPLOY  →  IMPROVE
 ```
 
-For machine-learning work, I emphasize data understanding, leakage prevention, reproducible splits, baseline comparisons, appropriate metrics, error analysis, and limitations. For backend work, I emphasize clear contracts, separation of concerns, persistence, validation, failure handling, testing, and deployment.
+For ML work: data understanding, leakage prevention, reproducible splits, baseline comparisons, appropriate metrics, error analysis, and limitations.
+
+For backend work: clear contracts, separation of concerns, validation, persistence, failure handling, testing, security, and deployment.
 
 ---
 
 ## Problem solving
 
-I use Java for DSA and competitive programming practice, with a focus on explaining constraints, invariants, edge cases, and complexity.
+I practice data structures and algorithms in Java, focusing on constraints, invariants, edge cases, reusable patterns, and complexity.
 
-- Arrays, strings, hashing, and two pointers
-- Sliding window and binary search
-- Greedy algorithms
-- Stacks, queues, linked structures
-- Trees and graphs
-- Breadth-first/depth-first traversal
-- Dynamic programming
+`Arrays` `Strings` `Hashing` `Two Pointers` `Sliding Window` `Binary Search` `Greedy` `Stacks` `Queues` `Trees` `Graphs` `DFS/BFS` `Dynamic Programming`
 
 [Codeforces](https://codeforces.com/profile/VardhanK) · [LeetCode solutions](https://github.com/VardhanVersion2/LeetCode-Solved-Problems) · [NeetCode submissions](https://github.com/VardhanVersion2/neetcode-submissions)
 
 ---
 
-## Community and leadership
+## Community
 
-- **Smart India Hackathon 2026 · PS26101:** Team Lead for Team INDIEFORGE; system architecture and technical problem framing.
+- **Smart India Hackathon 2026 · PS26101:** Team Lead for Team INDIEFORGE.
 - **GirlScript Summer of Code:** Selected participant.
 
 ---
 
-## Connect
-
-- [Portfolio](https://vk-29.vercel.app)
-- [LinkedIn](https://linkedin.com/in/vardhan-kushwaha-8ab04b304)
-- [GitHub](https://github.com/VardhanVersion2)
-- [Email](mailto:vardhankushwaha555@gmail.com)
-
 <div align="center">
 
-**Clear thinking. Reliable systems. Practical AI.**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vardhan_Kushwaha-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/vardhan-kushwaha-8ab04b304)
+[![GitHub](https://img.shields.io/badge/GitHub-VardhanVersion2-181717?style=flat-square&logo=github)](https://github.com/VardhanVersion2)
+[![Portfolio](https://img.shields.io/badge/Portfolio-vk--29.vercel.app-111827?style=flat-square&logo=vercel)](https://vk-29.vercel.app)
+
+**Clear thinking · Reliable systems · Practical AI**
 
 </div>
