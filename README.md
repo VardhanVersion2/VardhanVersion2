@@ -133,15 +133,50 @@ Next.js engineering portfolio with a server-side AI assistant.
 
 ---
 
+## ◈ Community-starred repositories
+
+Gradient project cards for repositories that have received stars. The badges are live and update with GitHub.
+
+<table>
+<tr>
+<td width="50%" align="center">
+<a href="https://github.com/VardhanVersion2/Rapid-Aid"><img src="./assets/starred-rapidaid.svg" alt="RapidAid — real-time emergency dispatch with AI-assisted voice triage" width="100%" /></a><br />
+<a href="https://github.com/VardhanVersion2/Rapid-Aid"><img src="https://img.shields.io/github/stars/VardhanVersion2/Rapid-Aid?style=flat&label=stars&color=22D3EE" alt="RapidAid GitHub stars" /></a>
+</td>
+<td width="50%" align="center">
+<a href="https://github.com/VardhanVersion2/Sentinal-AI-Applied-ML-Bot-Detection-Classification-Benchmark"><img src="./assets/starred-socialsentinel.svg" alt="SocialSentinel AI — social bot classification benchmark" width="100%" /></a><br />
+<a href="https://github.com/VardhanVersion2/Sentinal-AI-Applied-ML-Bot-Detection-Classification-Benchmark"><img src="https://img.shields.io/github/stars/VardhanVersion2/Sentinal-AI-Applied-ML-Bot-Detection-Classification-Benchmark?style=flat&label=stars&color=A78BFA" alt="SocialSentinel AI GitHub stars" /></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<a href="https://github.com/VardhanVersion2/VK-29"><img src="./assets/starred-vk29.svg" alt="VK-29 — Next.js portfolio with a server-side AI assistant" width="100%" /></a><br />
+<a href="https://github.com/VardhanVersion2/VK-29"><img src="https://img.shields.io/github/stars/VardhanVersion2/VK-29?style=flat&label=stars&color=60A5FA" alt="VK-29 GitHub stars" /></a>
+</td>
+<td width="50%" align="center">
+<a href="https://github.com/VardhanVersion2/We---Live-Happening-and-Aid"><img src="./assets/starred-we-live.svg" alt="We — Live Happening and Aid, geospatial community aid coordination" width="100%" /></a><br />
+<a href="https://github.com/VardhanVersion2/We---Live-Happening-and-Aid"><img src="https://img.shields.io/github/stars/VardhanVersion2/We---Live-Happening-and-Aid?style=flat&label=stars&color=34D399" alt="We — Live Happening and Aid GitHub stars" /></a>
+</td>
+</tr>
+</table>
+
+---
+
 ## ◈ GitHub analytics
 
 <div align="center">
 
 <a href="https://github.com/VardhanVersion2">
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=VardhanVersion2&show_icons=true&hide_border=true&bg_color=0B1020,17152B&title_color=67E8F9&text_color=C9D1D9&icon_color=A78BFA&rank_icon=github" alt="GitHub profile statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VardhanVersion2&theme=github_dark" alt="GitHub profile activity summary" />
+</a>
+
+<br />
+
+<a href="https://github.com/VardhanVersion2">
+  <img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=VardhanVersion2&theme=github_dark" alt="GitHub contribution and repository statistics" />
 </a>
 <a href="https://github.com/VardhanVersion2">
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=VardhanVersion2&layout=compact&hide_border=true&bg_color=0B1020,17152B&title_color=67E8F9&text_color=C9D1D9" alt="Most used programming languages on GitHub" />
+  <img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=VardhanVersion2&theme=github_dark" alt="Languages represented in public repositories" />
 </a>
 
 <br />
