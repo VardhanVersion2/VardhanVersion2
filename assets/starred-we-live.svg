@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="210" gradientUnits="userSpaceOnUse"><stop stop-color="#102520"/><stop offset=".54" stop-color="#13283A"/><stop offset="1" stop-color="#201B3B"/></linearGradient>
+    <linearGradient id="edge" x1="20" y1="0" x2="880" y2="210" gradientUnits="userSpaceOnUse"><stop stop-color="#34D399"/><stop offset="1" stop-color="#818CF8"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#A7F3D0" stroke-opacity=".05"/></pattern>
+  </defs>
+  <rect x="2" y="2" width="896" height="206" rx="22" fill="url(#bg)" stroke="url(#edge)" stroke-opacity=".7" stroke-width="2"/>
+  <rect x="3" y="3" width="894" height="204" rx="21" fill="url(#grid)"/>
+  <circle cx="835" cy="48" r="20" fill="#34D399" fill-opacity=".12"/>
+  <path d="m835 33 4.7 9.5 10.5 1.5-7.6 7.4 1.8 10.5-9.4-5-9.4 5 1.8-10.5-7.6-7.4 10.5-1.5L835 33Z" fill="#6EE7B7"/>
+  <text x="54" y="58" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2">FEATURED · GEOSPATIAL COMMUNITY AID</text>
+  <text x="54" y="108" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="34" font-weight="750">We — Live Happening &amp; Aid</text>
+  <text x="54" y="142" fill="#CBD5E1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17">Incident awareness and location-based aid coordination</text>
+  <text x="54" y="177" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing=".6">REACT  ·  TYPESCRIPT  ·  POSTGRESQL  ·  GEOLOCATION</text>
+</svg>
